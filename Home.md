@@ -4,3 +4,5 @@
 
 ### [Ubuntu Git Repository Connection](https://github.com/JosephMayfield/CSI230-01/wiki/Ubuntu-Git-Repository-Connection)
 
+### [Windows GIT Repository Connection](https://github.com/JosephMayfield/CSI230-01/wiki/_new?wiki%5Bname%5D=_Sidebar)
+
