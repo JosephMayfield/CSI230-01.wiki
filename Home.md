@@ -4,7 +4,7 @@
 
 ### [Ubuntu Git Repository Connection](https://github.com/JosephMayfield/CSI230-01/wiki/Ubuntu-Git-Repository-Connection)
 
-### [Windows GIT Repository Connection](https://github.com/JosephMayfield/CSI230-01/wiki/_new?wiki%5Bname%5D=_Sidebar)
+### [Windows GIT Repository Connection](https://github.com/JosephMayfield/CSI230-01/wiki/Windows-GIT-Repository-Connection)
 
 ### [Process Management - 1](https://github.com/JosephMayfield/CSI230-01/wiki/Process-Management-%E2%80%90-1)
 
