@@ -12,5 +12,5 @@
 
 ## Week 2
 
-
+### [Functions And Event Logs](https://github.com/JosephMayfield/CSI230-01/wiki/Functions-And-Event-Logs)
 
