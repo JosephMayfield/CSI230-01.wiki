@@ -10,7 +10,9 @@
 
 ### [Remote Desktop](https://github.com/JosephMayfield/CSI230-01/wiki/Remote-Desktop)
 
-## Week 2
+## Week 2 and 3
 
 ### [Functions And Event Logs](https://github.com/JosephMayfield/CSI230-01/wiki/Functions-And-Event-Logs)
+
+## Week 4
 
